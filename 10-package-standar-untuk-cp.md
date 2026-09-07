@@ -255,4 +255,4 @@ Sudah diverifikasi keduanya bekerja benar untuk kasus mengubah elemen di tengah 
 | `priority_queue<T>` | implement `heap.Interface` manual di atas slice |
 | `priority_queue<T, vector<T>, greater<T>>` | sama, cukup balik logika `Less` |
 
-Lanjut ke [11-pola-algoritma-competitive-programming.md](11-pola-algoritma-competitive-programming.md) untuk template algoritma siap pakai.
+Lanjut ke [11-pola-algoritma-competitive-programming](11-pola-algoritma-competitive-programming) untuk template algoritma siap pakai.

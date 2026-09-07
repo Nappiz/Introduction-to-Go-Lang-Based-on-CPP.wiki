@@ -254,4 +254,4 @@ a = tambahElemen(a, 4) // WAJIB assign balik
 - [ ] Apakah saya sengaja ingin dua slice berbagi array, atau saya butuh independen (pakai `copy`/`Clone`)?
 - [ ] Kalau bikin grid 2D, apakah saya `make()` di dalam loop untuk tiap baris?
 
-Lanjut ke [06-map-dan-set.md](06-map-dan-set.md).
+Lanjut ke [06-map-dan-set](06-map-dan-set).

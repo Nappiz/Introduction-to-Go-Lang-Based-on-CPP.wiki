@@ -153,4 +153,4 @@ Cheat sheet satu halaman untuk dibuka **saat contest**. Semua sudah dibahas deta
 - [ ] `defer writer.Flush()` ada?
 - [ ] Map sudah `make()` sebelum ditulis?
 
-Kalau ada gejala WA/RE/TLE yang membingungkan, buka [12-perangkap-cpp-ke-go-cheatsheet.md](12-perangkap-cpp-ke-go-cheatsheet.md) untuk penjelasan lebih detail per kasus. Kalau butuh starter code, pakai [template.go](template.go).
+Kalau ada gejala WA/RE/TLE yang membingungkan, buka [12-perangkap-cpp-ke-go-cheatsheet](12-perangkap-cpp-ke-go-cheatsheet) untuk penjelasan lebih detail per kasus. Kalau butuh starter code, pakai [template.go](template.go).

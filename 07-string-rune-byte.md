@@ -222,4 +222,4 @@ Untuk string ASCII, slicing `s[low:high]` bekerja seperti `s.substr(low, high-lo
 - [ ] Apakah soal melibatkan karakter non-ASCII? Kalau ya, hati-hati dengan `len()` dan indexing — pertimbangkan `[]rune`.
 - [ ] Apakah saya selalu cek `err` dari `strconv.Atoi`/`ParseFloat` kalau input tidak dijamin valid?
 
-Lanjut ke [08-struct-pointer-interface-generics.md](08-struct-pointer-interface-generics.md).
+Lanjut ke [08-struct-pointer-interface-generics](08-struct-pointer-interface-generics).

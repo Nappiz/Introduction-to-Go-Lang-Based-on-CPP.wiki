@@ -350,4 +350,4 @@ Go sebenarnya **punya** `goto`, tapi sangat jarang dipakai (dan tidak direkomend
 | `switch` dengan `break` manual | `switch` otomatis berhenti, `fallthrough` untuk lanjut |
 | `break;` (nested loop, pakai flag/goto) | `break outerLabel` |
 
-Lanjut ke [04-function-dan-closure.md](04-function-dan-closure.md) untuk fungsi, closure, defer, dan rekursi.
+Lanjut ke [04-function-dan-closure](04-function-dan-closure) untuk fungsi, closure, defer, dan rekursi.

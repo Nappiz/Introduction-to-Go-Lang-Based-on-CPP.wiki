@@ -642,4 +642,4 @@ func main() {
 | Medium 3 (Aggressive Cows) | Binary search on answer, sort (file 10, 11.5) |
 | Medium 4 (Merge Intervals) | Sort dengan comparator custom, pointer ke elemen slice (file 08.4, 10.1) |
 
-Kalau kamu bisa mengerjakan (atau minimal memahami sepenuhnya) kedelapan soal di atas, kamu sudah siap mengerjakan soal-soal easy dan medium di online judge manapun menggunakan Go. Lanjut ke [14-referensi-cepat-cpp-vs-go.md](14-referensi-cepat-cpp-vs-go.md) untuk cheat sheet yang bisa kamu buka saat contest sungguhan.
+Kalau kamu bisa mengerjakan (atau minimal memahami sepenuhnya) kedelapan soal di atas, kamu sudah siap mengerjakan soal-soal easy dan medium di online judge manapun menggunakan Go. Lanjut ke [14-referensi-cepat-cpp-vs-go](14-referensi-cepat-cpp-vs-go) untuk cheat sheet yang bisa kamu buka saat contest sungguhan.

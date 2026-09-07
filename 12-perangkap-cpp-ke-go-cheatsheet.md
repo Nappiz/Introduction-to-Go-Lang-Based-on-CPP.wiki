@@ -199,4 +199,4 @@ Sebelum menekan submit, tanya diri sendiri:
 - [ ] Apakah saya cek array/slice index sebelum akses, terutama di edge case ($n=0$, dll)?
 - [ ] Apakah map yang saya tulis sudah pasti di-`make()` dulu?
 
-Lanjut ke [13-latihan-soal-easy-medium.md](13-latihan-soal-easy-medium.md) untuk mempraktikkan semua ini.
+Lanjut ke [13-latihan-soal-easy-medium](13-latihan-soal-easy-medium) untuk mempraktikkan semua ini.

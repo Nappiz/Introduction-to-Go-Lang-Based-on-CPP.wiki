@@ -329,4 +329,4 @@ Sum([]float64{1.5, 2.5})   // 4
 | `template <typename T>` | `[T constraint]` di function/struct |
 | `stack<T>`, `vector<T>`, dll | bikin sendiri dengan generic struct `Stack[T any]` |
 
-Lanjut ke [09-fast-io.md](09-fast-io.md) — bagian yang **wajib** dikuasai supaya tidak TLE karena I/O.
+Lanjut ke [09-fast-io](09-fast-io) — bagian yang **wajib** dikuasai supaya tidak TLE karena I/O.

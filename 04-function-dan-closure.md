@@ -303,4 +303,4 @@ Sudah diuji langsung: rekursi sederhana (satu parameter int, tanpa alokasi berat
 | `try { } catch(...) { }` | `error` return value (kasus normal), `panic`/`recover` (kasus fatal) |
 | Rekursi terbatas ukuran stack fixed | Rekursi dengan stack yang bertumbuh dinamis (jauh lebih toleran) |
 
-Lanjut ke [05-array-dan-slice.md](05-array-dan-slice.md) — bagian **paling penting** untuk dipahami betul sebelum menulis solusi CP apapun di Go.
+Lanjut ke [05-array-dan-slice](05-array-dan-slice) — bagian **paling penting** untuk dipahami betul sebelum menulis solusi CP apapun di Go.

@@ -465,4 +465,4 @@ Pola `if cur.Dist > dist[cur.Node] { continue }` ini **penting** — karena Go t
 | "jarak terpendek dengan bobot" | Dijkstra |
 | Angka hasil sangat besar, disebut "mod $10^9+7$" | modpow + (kalau ada kombinasi) nCr |
 
-Lanjut ke [12-perangkap-cpp-ke-go-cheatsheet.md](12-perangkap-cpp-ke-go-cheatsheet.md) untuk checklist jebakan yang wajib diperiksa sebelum contest.
+Lanjut ke [12-perangkap-cpp-ke-go-cheatsheet](12-perangkap-cpp-ke-go-cheatsheet) untuk checklist jebakan yang wajib diperiksa sebelum contest.

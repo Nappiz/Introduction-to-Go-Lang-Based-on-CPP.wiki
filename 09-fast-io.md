@@ -215,4 +215,4 @@ fmt.Fprint(writer, sb.String())
 - [ ] Kalau pakai `bufio.Scanner`, apakah saya sudah set `scanner.Buffer(...)` untuk mengantisipasi baris panjang?
 - [ ] Kalau lupa `Flush()` dan output kelihatan kosong/tidak lengkap — ini kemungkinan besar sebabnya.
 
-Lanjut ke [10-package-standar-untuk-cp.md](10-package-standar-untuk-cp.md) untuk package `sort`, `slices`, `math`, dan lainnya.
+Lanjut ke [10-package-standar-untuk-cp](10-package-standar-untuk-cp) untuk package `sort`, `slices`, `math`, dan lainnya.

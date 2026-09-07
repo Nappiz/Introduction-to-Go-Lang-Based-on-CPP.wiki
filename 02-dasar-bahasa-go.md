@@ -324,4 +324,4 @@ Ini konsisten dengan standar floating point IEEE 754, sama seperti C++.
 | `swap(a, b)` | `a, b = b, a` |
 | `x++` sebagai ekspresi | tidak ada, harus statement terpisah |
 
-Lanjut ke [03-struktur-kontrol.md](03-struktur-kontrol.md) untuk if/else, loop, dan switch.
+Lanjut ke [03-struktur-kontrol](03-struktur-kontrol) untuk if/else, loop, dan switch.

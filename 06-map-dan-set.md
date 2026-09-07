@@ -241,4 +241,4 @@ for _, k := range keys {
 - [ ] Kalau soal butuh urutan output tertentu, sudah sort key/value ke slice dulu, bukan iterasi map langsung?
 - [ ] Kalau cuma butuh cek "apakah key ada", pakai idiom `_, ok := m[k]` bukan bandingkan value ke zero value (karena zero value bisa ambigu dengan value asli)?
 
-Lanjut ke [07-string-rune-byte.md](07-string-rune-byte.md).
+Lanjut ke [07-string-rune-byte](07-string-rune-byte).
