@@ -154,3 +154,7 @@ Cheat sheet satu halaman untuk dibuka **saat contest**. Semua sudah dibahas deta
 - [ ] Map sudah `make()` sebelum ditulis?
 
 Kalau ada gejala WA/RE/TLE yang membingungkan, buka [12-perangkap-cpp-ke-go-cheatsheet](12-perangkap-cpp-ke-go-cheatsheet) untuk penjelasan lebih detail per kasus. Kalau butuh starter code, pakai [template.go](template.go).
+
+---
+
+Ini file terakhir bagian Competitive Programming. Kalau kamu sudah nyaman menulis solusi Go untuk soal easy-medium, lanjutkan ke bagian **Backend Engineering** dari modul ini: [[15-pengantar-backend-engineering]] — membahas HTTP server, database, goroutine/channel untuk concurrency, autentikasi, sampai proyek backend nyata yang siap di-deploy.

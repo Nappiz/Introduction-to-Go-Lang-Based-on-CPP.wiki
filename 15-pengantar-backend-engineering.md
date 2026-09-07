@@ -19,7 +19,7 @@ Sebelum masuk kode, penting menyamakan model mental dulu. Beberapa asumsi yang o
 | Error handling | Asumsikan input sesuai batasan soal | Wajib antisipasi semua jalur gagal: network timeout, DB down, input jahat/salah format |
 | Kolaborasi | Solo per kontestan | Kerja tim — kode dibaca, direview, dan diubah orang lain terus-menerus |
 
-Poin yang paling menentukan arah modul ini adalah baris **concurrency**. Di file Home.md modul CP disebutkan modul itu sengaja tidak membahas goroutine/channel karena tidak relevan untuk soal CP biasa. Di backend, kebalikannya: begitu server kamu menerima lebih dari satu request bersamaan (yang terjadi sejak detik pertama server itu online), goroutine dan channel jadi alat yang **selalu** kamu pegang, bukan fitur eksotis.
+Poin yang paling menentukan arah modul ini adalah baris **concurrency**. Bagian CP (file 01-14) sengaja tidak membahas goroutine/channel karena memang tidak relevan untuk soal CP biasa — itu bukan kelalaian, itu keputusan sadar supaya fokus belajar sintaks dasar tidak terpecah. Di backend, kebalikannya: begitu server kamu menerima lebih dari satu request bersamaan (yang terjadi sejak detik pertama server itu online), goroutine dan channel jadi alat yang **selalu** kamu pegang, bukan fitur eksotis.
 
 ## 15.2 Kenapa Go untuk backend — trade-off yang jujur
 
