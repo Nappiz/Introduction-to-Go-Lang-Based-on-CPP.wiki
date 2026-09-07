@@ -173,7 +173,7 @@ Output yang diharapkan:
 Hello, Competitive Programming!
 ```
 
-Kalau ini berhasil, environment kamu sudah siap. Lanjut ke [02-dasar-bahasa-go.md](02-dasar-bahasa-go.md) untuk mulai belajar sintaks dasarnya.
+Kalau ini berhasil, environment kamu sudah siap. Lanjut ke [02-dasar-bahasa-go](02-dasar-bahasa-go) untuk mulai belajar sintaks dasarnya.
 
 ## 1.8 Editor / IDE
 
@@ -182,4 +182,4 @@ Kamu tidak wajib pakai IDE berat. Untuk CP, cukup:
 - Kalau pakai VS Code/Kiro, install extension resmi **"Go"** dari tim Go (by `golang.go`) untuk syntax highlighting, auto-format (`gofmt`), dan auto-complete dasar.
 - `gofmt` (built-in, otomatis jalan kalau extension terinstall) akan merapikan indentasi/spasi kode kamu otomatis saat save — jangan kaget kalau format kode berubah sedikit, itu normal dan direkomendasikan diikuti (komunitas Go sangat strict soal format konsisten).
 
-Lanjut ke [02-dasar-bahasa-go.md](02-dasar-bahasa-go.md).
+Lanjut ke [02-dasar-bahasa-go](02-dasar-bahasa-go).
